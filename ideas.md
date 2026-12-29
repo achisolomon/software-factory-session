@@ -7,11 +7,12 @@ For Adi, Achi and Shani. Each section has the message we want people to leave wi
 **Message:** it becomes a factory when work moves to the next step, and gets checked, without you pushing it.
 
 Angles:
-- **Same three questions for each of us:** "A factory is...", "I trust it when...", "I still do...".
+- **One view each:** Achi on a team of specialists, Shani on how it works inside an organization, Adi still to come.
+- Same three questions for each of us: "A factory is...", "I trust it when...", "I still do...".
 - Before and after: one real ticket, done by hand and then by the factory.
 - Disagree on purpose: each of us defends a different definition and the room votes.
 
-Starting points for Adi and Shani, to use, change or ignore:
+Starting points for Adi, to use, change or ignore:
 - The user: "I hand over a ticket. What do I need to see to believe the result?"
 - The builder: "What broke when we ran it for a team and not just for me?"
 - The skeptic: "What do we lose when nobody writes the code by hand?"

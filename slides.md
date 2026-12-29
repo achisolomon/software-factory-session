@@ -34,6 +34,40 @@ Adi, Achi and Shani · TechGym
 
 ---
 
+## Three of us, three views
+
+<div class="cols">
+<div>
+
+### Adi
+
+<span class="todo">Coming soon</span>
+
+</div>
+<div>
+
+### Achi
+
+A team of specialists, not one clever agent. Each has one job, and the line stops for my approval at the decisions that matter.
+
+</div>
+<div>
+
+### Shani
+
+How it works inside an organization: who sends work in, who owns the line, and where people make the decisions.
+
+</div>
+</div>
+
+<!--
+About two sentences each, in your own words. A disagreement here is good: it sets up the rest of the session.
+If you get stuck, finish these: "A factory is...", "I trust it when...", "I still do...".
+Shani: what a software factory is in an organization, and how it works day to day. Who may start a run, who maintains the checks and the context, and who answers when a run gets stuck?
+-->
+
+---
+
 ## The difference is who takes the next step
 
 | | You do | The machine does |
@@ -60,21 +94,6 @@ The definition we argue for: it becomes a factory when work moves to the next st
 Walk the line once, left to right. Solid lines are the normal path. Dashed lines are the exceptions that call a person.
 The question to plant: which of these boxes does your team already have?
 What starts a run is a real choice: every new ticket, or a person pressing go? Opening it to every ticket needs a triage gate and permissions.
--->
-
----
-
-## Three of us, the same three questions
-
-| | Adi | Achi | Shani |
-|---|---|---|---|
-| A factory is... | <span class="todo">Coming soon</span> | A team of specialists, not one clever agent | <span class="todo">Coming soon</span> |
-| I trust it when... | <span class="todo">Coming soon</span> | "Done" means the checks ran again | <span class="todo">Coming soon</span> |
-| I still do... | <span class="todo">Coming soon</span> | The approvals that can't be undone | <span class="todo">Coming soon</span> |
-
-<!--
-One minute each. The same three questions make the differences easy to hear.
-Then ask the room to finish the first sentence.
 -->
 
 ---
