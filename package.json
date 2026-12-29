@@ -1,0 +1,16 @@
+{
+  "name": "software-factory-session",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Slides for the TechGym session on software factories",
+  "scripts": {
+    "dev": "marp --server --html --theme-set theme.css -- .",
+    "html": "marp slides.md --no-stdin --html --theme-set theme.css -o dist/index.html && cp -r fonts diagrams dist/",
+    "pdf": "marp slides.md --no-stdin --html --theme-set theme.css --allow-local-files --pdf -o dist/slides.pdf",
+    "pptx": "marp slides.md --no-stdin --html --theme-set theme.css --allow-local-files --pptx -o dist/slides.pptx",
+    "build": "npm run html && npm run pdf && npm run pptx"
+  },
+  "devDependencies": {
+    "@marp-team/marp-cli": "^4.5.1"
+  }
+}

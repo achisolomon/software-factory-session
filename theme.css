@@ -1,0 +1,56 @@
+/* @theme factory */
+@import 'default';
+@font-face { font-family: 'Archivo'; src: url('fonts/archivo.woff2') format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; }
+
+:root { --floor: #e9edec; --ink: #14201d; --quiet: #4c5b57; --rule: #b4bfbc; --green: #0c5a45; --signal: #ffc61a; }
+
+section {
+  width: 1280px; height: 720px; padding: 60px 70px 64px;
+  background: var(--floor); color: var(--ink);
+  font-family: 'Archivo', Arial, sans-serif; font-size: 32px; line-height: 1.35;
+  display: flex; flex-direction: column; justify-content: flex-start;
+}
+h1, h2 { color: var(--ink); font-stretch: 112%; font-weight: 750; letter-spacing: -0.015em; line-height: 1.1; margin: 0; border: 0; text-wrap: balance; }
+h1 { font-size: 88px; }
+h2 { font-size: 46px; margin-bottom: 34px; max-width: 1080px; }
+h3 { font-size: 34px; font-weight: 700; color: var(--ink); margin: 0 0 8px; }
+p { margin: 0 0 16px; }
+a { color: var(--green); }
+strong { font-weight: 700; color: inherit; }
+ul, ol { margin: 0; padding-left: 1.1em; }
+li { margin: 0 0 18px; }
+li::marker { color: var(--green); font-weight: 700; }
+section::after { color: var(--quiet); font-size: 18px; right: 70px; bottom: 26px; }
+footer { color: var(--quiet); font-size: 18px; left: 70px; right: 160px; bottom: 26px; }
+footer a { color: inherit; }
+
+section table { display: table; width: 100%; border-collapse: collapse; font-size: 28px; line-height: 1.3; margin: 0; }
+section table th, section table td { border: 0; border-bottom: 1px solid var(--rule); padding: 13px 20px 13px 0; text-align: left; vertical-align: top; background: none; }
+section table tr, section table tr:nth-child(2n) { background: none; border: 0; }
+section table th { color: var(--quiet); font-weight: 600; font-size: 23px; border-bottom: 2px solid var(--ink); }
+section table td:first-child { font-weight: 700; }
+
+.cols { display: grid; grid-template-columns: repeat(var(--n, 3), 1fr); gap: 40px; }
+.cols > div { border-top: 4px solid var(--ink); padding-top: 18px; }
+.cols p, .cols li { font-size: 30px; }
+.todo { background: var(--signal); padding: 2px 8px; }
+.end { margin-top: auto; margin-bottom: 16px; font-size: 34px; font-weight: 650; text-wrap: balance; }
+.floors { display: grid; gap: 10px; }
+.floors > div { display: grid; grid-template-columns: 50px 320px 1fr; align-items: center; background: #fff; padding: 16px 24px; }
+.floors { font-size: 28px; }
+.floors b { font-size: 30px; }
+.floors .n { color: var(--green); }
+img.diagram { width: 1080px; margin: 0 auto; display: block; }
+
+section.title { background: var(--ink); color: #fff; justify-content: flex-end; }
+section.title h1 { color: #fff; font-size: 124px; margin-bottom: 26px; }
+section.title p { font-size: 32px; margin: 0; color: #cfd9d6; }
+
+section.part { background: var(--signal); justify-content: flex-end; }
+section.part .no { font-size: 250px; line-height: .8; font-weight: 800; font-stretch: 125%; margin: 0 0 44px -10px; }
+section.part h1 { font-size: 76px; max-width: 1060px; }
+section.part::after { color: var(--ink); }
+
+section.big { justify-content: center; }
+section.big h2 { font-size: 70px; max-width: 1120px; }
+section.big p { font-size: 38px; max-width: 1050px; }
