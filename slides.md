@@ -34,6 +34,24 @@ Adi, Achi and Shani · TechGym
 
 ---
 
+## The difference is who takes the next step
+
+| | You do | The machine does |
+|---|---|---|
+| Autocomplete | Write the code | Finishes your line |
+| Chat | Ask, copy, run, ask again | Answers |
+| Agent | Watch one task | Works until it thinks it's done |
+| Factory | Set the goal, judge the result | Moves work between steps, and checks it |
+
+<p class="end">With an agent, you are the conveyor belt.</p>
+
+<!--
+Opening question: which row did you work in yesterday? Most people are in two or three at once, and that's fine.
+The definition we argue for: it becomes a factory when work moves to the next step, and gets checked, without you pushing it.
+-->
+
+---
+
 ## A ticket goes in, a trusted PR comes out
 
 <img class="diagram" src="diagrams/line.svg" alt="A ticket starts triage, build, verify and pull request. People clarify vague tickets, unblock stuck runs and decide on the merge.">
@@ -46,34 +64,17 @@ What starts a run is a real choice: every new ticket, or a person pressing go? O
 
 ---
 
-## Three of us, three views
+## Three of us, the same three questions
 
-<div class="cols">
-<div>
-
-### Adi
-
-<span class="todo">Coming soon</span>
-
-</div>
-<div>
-
-### Achi
-
-A team of specialists, not one clever agent. Each has one job, and the line stops for my approval at the decisions that matter.
-
-</div>
-<div>
-
-### Shani
-
-<span class="todo">Coming soon</span>
-
-</div>
-</div>
+| | Adi | Achi | Shani |
+|---|---|---|---|
+| A factory is... | <span class="todo">Coming soon</span> | A team of specialists, not one clever agent | <span class="todo">Coming soon</span> |
+| I trust it when... | <span class="todo">Coming soon</span> | "Done" means the checks ran again | <span class="todo">Coming soon</span> |
+| I still do... | <span class="todo">Coming soon</span> | The approvals that can't be undone | <span class="todo">Coming soon</span> |
 
 <!--
-About two sentences each, in your own words. A disagreement here is good: it sets up the rest of the session.
+One minute each. The same three questions make the differences easy to hear.
+Then ask the room to finish the first sentence.
 -->
 
 ---
@@ -116,6 +117,24 @@ Fallback if the network fails: the recorded run at the top of the README. Downlo
 <div class="no">2</div>
 
 # Which factories exist today?
+
+---
+
+## Four different things get called a factory
+
+| | What you get | Examples |
+|---|---|---|
+| Hosted service | The whole line, run for you | Factory, Devin, Warp Oz |
+| Open source factory | A line you can read and change | OpenHands, Open Software Factory |
+| Blueprint | A spec or reference to build from | Symphony, Attractor |
+| Building block | One part, such as the sandbox | E2B, Modal, Daytona |
+
+<p class="end">Before you compare two tools, check that they are in the same row.</p>
+
+<!--
+The rows are our own grouping, and some tools fit two. Symphony is a spec with a reference implementation.
+Ask the room to place the tool they use.
+-->
 
 ---
 
@@ -196,6 +215,46 @@ Second question: at which level do you build it? Personal, team or department?
 <div class="no">3</div>
 
 # Context, compute and sandboxing
+
+---
+
+## Every run needs three answers
+
+<div class="cols">
+<div>
+
+### Context
+
+What does it know?
+
+Too little, and it guesses.
+
+</div>
+<div>
+
+### Compute
+
+Where does it work?
+
+Too weak, and it can't check itself.
+
+</div>
+<div>
+
+### Sandbox
+
+What can it touch?
+
+Too open, and one bad run hurts.
+
+</div>
+</div>
+
+<p class="end">When a run fails, ask which of the three was missing before you blame the model.</p>
+
+<!--
+Use this as the map for the section. The next three slides take one column each.
+-->
 
 ---
 
@@ -325,6 +384,23 @@ The guide reports about 11,000 PRs in a month with about 0.5% reverted. Those ar
 
 ---
 
+## Give it more freedom one kind of task at a time
+
+| | The factory may | It moves up when |
+|---|---|---|
+| Suggest | Comment on a person's PR | People act on most comments |
+| Propose | Open a PR that a person reviews | Reviews stop finding real problems |
+| Merge | Merge low-risk changes on its own | It stays here only while reverts are rare |
+
+<p class="end">Typo fixes can be on the last row while payments stay on the first.</p>
+
+<!--
+Trust belongs to a kind of task, not to the whole factory. One bad result moves that kind of task back down.
+Decide what "most" and "rare" mean for your team before you start, not after.
+-->
+
+---
+
 ## Put people where a mistake is expensive
 
 <div class="cols" style="--n: 2">
@@ -384,6 +460,21 @@ Tomasz Tunguz's version of the parts: shared context, skills and specs, an execu
 
 ---
 
+## Is a process ready for its own factory?
+
+1. **Can you write down what "good" looks like?** If not, nothing can check it.
+2. **Can you undo a bad result?** A PR can be reverted. A sent email can't.
+3. **Does the context live somewhere an agent can read?** Or only in people's heads?
+4. **Does one person own the result?** A factory can't be accountable.
+
+<p class="end">Four yeses: try it. One no: fix that first.</p>
+
+<!--
+Exercise: pick one process outside engineering, such as support replies or invoices, and run it through the four questions with the room.
+-->
+
+---
+
 ## Or is "factory" the wrong picture?
 
 <div class="cols" style="--n: 2">
@@ -427,6 +518,23 @@ Every run you start returns as a question, a review or a failure. The bottleneck
 
 <!--
 Ask the room: how many agent runs do you have open right now? How many do you remember the reason for?
+-->
+
+---
+
+## Work in rounds, not on every ping
+
+| | What you do | What the factory does |
+|---|---|---|
+| Start of day | Choose the tasks, write clear tickets | Runs them |
+| Focus time | Your own deep work, no pings | Collects questions, retries failures |
+| Midday round | Answer everything in one go | Continues |
+| End of day | Review PRs, merge or send back | Takes the long jobs overnight |
+
+<!--
+This is a suggestion to argue with, not a method we have measured.
+The rule underneath: you go to the factory at set times. It interrupts you only for something urgent.
+Ask: what would count as urgent on your team?
 -->
 
 ---

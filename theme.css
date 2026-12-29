@@ -33,7 +33,7 @@ section table td:first-child { font-weight: 700; }
 .cols { display: grid; grid-template-columns: repeat(var(--n, 3), 1fr); gap: 40px; }
 .cols > div { border-top: 4px solid var(--ink); padding-top: 18px; }
 .cols p, .cols li { font-size: 30px; }
-.todo { background: var(--signal); padding: 2px 8px; }
+.todo { background: var(--signal); white-space: nowrap; padding: 2px 8px; }
 .end { margin-top: auto; margin-bottom: 16px; font-size: 34px; font-weight: 650; text-wrap: balance; }
 .floors { display: grid; gap: 10px; }
 .floors > div { display: grid; grid-template-columns: 50px 320px 1fr; align-items: center; background: #fff; padding: 16px 24px; }
