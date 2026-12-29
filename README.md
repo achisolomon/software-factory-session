@@ -11,6 +11,7 @@ The deck is one Markdown file, built with [Marp](https://marp.app/).
 | `slides.md` | The slides. Speaker notes are the HTML comments under each slide |
 | `theme.css` | Colors, type and layout |
 | `diagrams/` | The diagram and the script that draws it |
+| `ideas.md` | Angles, room exercises and what to cut, for each section |
 | `SOURCES.md` | Where the facts come from, and what is still unread |
 
 ## Edit and present
