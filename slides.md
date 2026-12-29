@@ -34,18 +34,6 @@ Adi, Achi and Shani · TechGym
 
 ---
 
-## A ticket goes in, a trusted PR comes out
-
-<img class="diagram" src="diagrams/line.svg" alt="A ticket starts triage, build, verify and pull request. People clarify vague tickets, unblock stuck runs and decide on the merge.">
-
-<!--
-Walk the line once, left to right. Solid lines are the normal path. Dashed lines are the exceptions that call a person.
-The question to plant: which of these boxes does your team already have?
-What starts a run is a real choice: every new ticket, or a person pressing go? Opening it to every ticket needs a triage gate and permissions.
--->
-
----
-
 ## Three of us, three views
 
 <div class="cols">
@@ -67,13 +55,26 @@ A team of specialists, not one clever agent. Each has one job, and the line stop
 
 ### Shani
 
-<span class="todo">Coming soon</span>
+How it works inside an organization: who sends work in, who owns the line, and where people make the decisions.
 
 </div>
 </div>
 
 <!--
 About two sentences each, in your own words. A disagreement here is good: it sets up the rest of the session.
+Shani: what a software factory is in an organization, and how it works day to day. Who may start a run, who maintains the checks and the context, and who answers when a run gets stuck?
+-->
+
+---
+
+## A ticket goes in, a trusted PR comes out
+
+<img class="diagram" src="diagrams/line.svg" alt="A ticket starts triage, build, verify and pull request. People clarify vague tickets, unblock stuck runs and decide on the merge.">
+
+<!--
+Walk the line once, left to right. Solid lines are the normal path. Dashed lines are the exceptions that call a person.
+The question to plant: which of these boxes does your team already have?
+What starts a run is a real choice: every new ticket, or a person pressing go? Opening it to every ticket needs a triage gate and permissions.
 -->
 
 ---
